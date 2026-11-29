@@ -1,4 +1,5 @@
 <<<<<<< HEAD
+<<<<<<< HEAD
 <div align="center">
 
 <img src="assets/icon.png" width="120" alt="HeadMouse logo">
@@ -51,6 +52,9 @@ python -m headmouse.main
 
 ## 📄 License
 MIT
+=======
+# Headmouse
+>>>>>>> 07f7f4725ed85e1cc3108400ca425c5218a6d8d2
 =======
 # Headmouse
 >>>>>>> 07f7f4725ed85e1cc3108400ca425c5218a6d8d2
